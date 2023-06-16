@@ -77,4 +77,14 @@ This allows the user to create progressive scenario, disabling events when not n
 
 An End Conditions defines when the detection should stop automatically. 
 They are not mandatory and running a scenario without any will just run it until you manually stops it, or all events are disabled.
-It contains an Event associated with a number of executions
+It contains an Event associated with a number of executions.
+
+
+# Scenario processing
+
+
+<br>
+
+<p align="center">
+    <img alt='Scenario Structure' src='https://github.com/Nain57/Smart-AutoClicker/blob/master/documentation/diagrams/scenario_processing.png?raw=true'/>
+</p>
