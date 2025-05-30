@@ -2,8 +2,6 @@
 
 Here, you will find more information about how Klick'r handles your Smart scenarios, how they are structured and how to create the best scenario for your use cases. I will explain how a Smart scenario is structured and how Klick'r is executing it in order to use Klick'r for complex automation, as automation based on image detection is really different than timer based automation like any regular autoclicker.
 
-You can refer to the wiki index on the side in order to quickly jump to the section of your interest. 
-
 <br>
 
 
