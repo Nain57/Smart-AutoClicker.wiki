@@ -1,4 +1,4 @@
-# Screen Condition Menu
+# Screen Condition List
 
 _**Screen Conditions**_ are one of the two component of a _**Screen Event**_. They determine what should be displayed on your screen in order to execute the _**Actions**_ associated to your Event.
 
@@ -186,4 +186,29 @@ Controlling the priority of your Screen Conditions can be useful in two cases:
 * When using a _**Click Action**_ that clicks on the detected _**Screen Condition**_ in a _**Screen Event**_ that uses the condition operator **OR**: when using this operator, the detection will stops at the first _**Screen Condition**_ fulfilled and the _**Click Action**_ will be executed on it. 
 * When trying to optimize your scenario timings. If you have two _**Screen Conditions**_ to check in the same _**Screen Event**_, and one of them is smaller than the other, you can set the small Screen Condition before the big one, as if the small one is not fulfilled (or fulfilled for **OR** operator), Klick'r will not check the big one as it will not change the outcome of this _**Screen Event**_ conditions verification.
 
+<br>
+
+# Image Conditions
+
+## Capture
+
+When creating a new _**Image Condition**_, you will be prompted first to take a screenshot. This screenshot must contains what you want to verify during your _**Smart Scenario**_ execution.
+
+<table width="100%">
+  <tr>
+    <td width="20%">
+      <div align="center">
+        <a href="https://github.com/user-attachments/assets/d2804442-4e87-4d8a-8ad5-63142e9f6fc1" target="_blank">
+          <img src="https://github.com/user-attachments/assets/d2804442-4e87-4d8a-8ad5-63142e9f6fc1" alt="Image">
+        </a>
+      </div>
+    </td>
+    <td width="80%" style="padding-left: 16px;">
+      Once the screenshot is taken, this screen will be displayed, allowing you to crop it. You can resize the selector by dragging one of its side, move it by dragging its center, or control the zoom on the screenshot with a pinch to zoom gesture. When the selector is correctly placed, you can press validate
+to move to the Screen Condition configuration dialog.
+    </td>
+  </tr>
+</table>
+
+This step is crucial in your _**Image Condition**_ , as you need to get the ideal picture of what you want to detect. Here are a few tips:
 
