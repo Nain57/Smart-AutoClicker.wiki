@@ -20,7 +20,9 @@ The _**Pause Action**_ is doing a pause in your Scenario execution, meaning it w
   <tr>
     <td width="20%">
       <div align="center">
-        <img src="https://github.com/user-attachments/assets/1e03570e-afab-42d1-9948-91a3b8fb8650" alt="Image">
+        <a href="https://github.com/user-attachments/assets/1e03570e-afab-42d1-9948-91a3b8fb8650" target="_blank">
+          <img src="https://github.com/user-attachments/assets/1e03570e-afab-42d1-9948-91a3b8fb8650" alt="Image">
+        </a>
       </div>
     </td>
     <td width="80%" style="padding-left: 16px;">
@@ -36,7 +38,9 @@ The _**Pause Action**_ is doing a pause in your Scenario execution, meaning it w
   <tr>
     <td width="20%">
       <div align="center">
-        <img src="https://github.com/user-attachments/assets/08ebb6e9-d990-4f70-a7f4-f2ac7cbc8929" alt="Image">
+        <a href="https://github.com/user-attachments/assets/08ebb6e9-d990-4f70-a7f4-f2ac7cbc8929" target="_blank">
+          <img src="https://github.com/user-attachments/assets/08ebb6e9-d990-4f70-a7f4-f2ac7cbc8929" alt="Image">
+        </a>
       </div>
     </td>
     <td width="80%" style="padding-left: 16px;">
