@@ -4,8 +4,6 @@ The _**Change Counter Action**_ is changing the value of a _**Counter**_ in orde
 > * Unlike other Scenario items, _**Counters**_ are not directly created. Instead, they are automatically created for you when you create an _**Action**_ or a _**Condition**_ that references them.
 
 <br>
-![Action-Counter-Operation-Value](https://github.com/user-attachments/assets/)
-![Action-Counter-Operation-Counter](https://github.com/user-attachments/assets/)
 
 <table width="100%">
   <tr>
