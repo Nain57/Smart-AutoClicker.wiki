@@ -4,6 +4,8 @@ The _**Swipe Action**_ is executing a swipe gesture on your device touch screen.
 > * The execution of your Scenario will wait until the swipe gesture is completed before resuming.
 > * Gesture speed is linear.
 
+<br>
+
 <table width="100%">
   <tr>
     <td width="20%">
