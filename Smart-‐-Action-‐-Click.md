@@ -1,4 +1,9 @@
-The _**Click Action**_ is executing a click gesture on your device touch screen. The execution of your Scenario will wait until the click gesture is completed before resuming.
+The _**Click Action**_ is executing a click gesture on your device touch screen. 
+
+> [!NOTE]
+> The execution of your Scenario will wait until the click gesture is completed before resuming.
+
+<br>
 
 <table width="100%">
   <tr>
