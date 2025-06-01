@@ -1,90 +1,124 @@
-# Structure of a Scenario
+# Klick'r Wiki
 
-When using Smart AutoClicker, you need to understand several concept before taking full advantage of the capabilities of the application. The first thing to understand is the structure of a Scenario. 
-
-Here is its general structure:
+Welcome to Klick'r official documentation! Here, you will find all you need to create and optimize your automation scenario.
+Before starting, I highly recommend reading the [Smart Engine documentation](https://github.com/Nain57/Smart-AutoClicker/wiki/Smart-Scenario-‐-Engine), as it crucial to understand how Klick'r is reading your scenario.
 
 <br>
 
-<p align="center">
-    <img alt='Scenario Structure' src='https://github.com/Nain57/Smart-AutoClicker/blob/master/documentation/diagrams/scenario_structure.png?raw=true'/>
-</p>
+# Conditions
 
-
-## Scenario
-
-A Scenario defines what will happen when you start the detection.
-It contains:
-* A ordered list of Events, defining what will happen and when it will happen.
-* A list of End conditions, defining when to stop the detection automatically.
-* The global detection settings, like the Anti Detection state or the detection quality/speed.
-
-
-## Event
-
-An Event defines which Actions to execute and under which Conditions those actions should be executed.
-It contains: 
-* A list of Conditions, defining what the device should display in order to execute the Actions.
-* A ordered list of Actions, defining what is executed once the conditions are fulfilled.
-* A state, defining if this event should be executed or not. It can be changed with a specific Action.
-
-
-## Condition
-
-A condition defines what should be displayed on your device's screen in order to execute the list of Actions.
-It contains:
-* A screenshot of the element to be detected on the screen.
-* The area of detection (same spot or the whole screen).
-* The tolerance for the detection. The algorithm create a confidence score every time it compares a screen frame with a Condition screenshot. The tolerance is the tolerated difference between a 100% and the current match. Ex: Detection of the condition have a confidence score of 94%, if the tolerance is at least 100 - 94 = 6, the condition will be detected as visible on the screen, if the tolerance is below 6, it will ignored.
-* The visibility on screen. Useful to negate a condition (iow, execute an action once something is no longer displayed).
-
-
-## Actions
-
-An Action defines what should be executed once the Conditions of an Event are fulfilled.
-There is multiple types of Actions, each of them allowing you to interact differently with your device. All the actions of an Event are contained in an ordered list, and the actions will be executed with the same order.
-
-### Click
-
-Simulate a click on your device. To select the coordinates, you can either:
-* Manually select a position on the screen.
-* Click on the detected Condition position.
-
-### Swipe
-
-Simulate a swipe gesture on your device. 
-You have to manually select two positions, the start and the end of the swipe gesture. 
-
-### Pause
-
-Pause the processing for a given duration.
-This is useful for waiting between two actions, or to add at the end of the action list in order to avoid executing the Event twice to quickly.
-
-### Intent
-
-Start another application, or simply interact with them.
-There is two configuration modes:
-* Simple, allowing the user to select which application to start
-* Advanced, offering access to the whole Android Intent API. Documentation is available [https://developer.android.com/reference/android/content/Intent](here).
-
-### Event State
-
-Change the enabled state of an Event during the processing. 
-This allows the user to create progressive scenario, disabling events when not needed and enabling new ones while processing.
-
-
-## End Condition
-
-An End Conditions defines when the detection should stop automatically. 
-They are not mandatory and running a scenario without any will just run it until you manually stops it, or all events are disabled.
-It contains an Event associated with a number of executions.
-
-
-# Scenario processing
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Condition-‐-Screen-‐-Image" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/ba8a7a0a-689b-4da0-b5d2-997fd9cdc1b1" alt="Image">
+          <p>Image Detected<br>Screen Event Only</p>
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Condition-‐-Trigger-‐-Broadcast-Received" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/325562d9-d9ca-4fc6-8337-4634d349a4dc" alt="Image">
+          <p>Broadcast Received<br>Trigger Event Only</p> 
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Condition-‐-Trigger-‐-Counter-Reached" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/6632d3a8-75c7-4db7-b237-569f31f3ec8d" alt="Image">
+          <p>Counter Reached<br>TriggerEvent Only</p> 
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Condition-‐-Trigger-‐-Counter-Reached" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/1140b797-8536-4736-920c-55e3bf5dd64a" alt="Image">
+          <p>Timer Reached<br>TriggerEvent Only</p> 
+        </div>
+      </a>
+    </td>
+  </tr>
+</table>
 
 
 <br>
 
-<p align="center">
-    <img alt='Scenario Structure' src='https://github.com/Nain57/Smart-AutoClicker/blob/master/documentation/diagrams/scenario_processing.png?raw=true'/>
-</p>
+# Actions
+
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Click" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/44862fcc-22e7-4b3f-89eb-34fbcf47984b" alt="Image">
+          <p>Click</p>
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Swipe" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/79358559-846b-40be-a9bd-ef4a3ef9fd40" alt="Image">
+          <p>Swipe</p> 
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Pause" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/4a938d42-dacc-4516-b857-1c93821386a0" alt="Image">
+          <p>Pause</p> 
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Notification" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/3955b959-9cdf-4178-8638-89589dd9aff5" alt="Image">
+          <p>Notification</p> 
+        </div>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Change-Counter" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/e28ef866-e52b-4149-98e4-a2ff0c91c8a1" alt="Image">
+          <p>Change Counter</p> 
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Change-event-state" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/4be132df-5c65-46c7-8f63-dd190cde9c44" alt="Image">
+          <p>Change Event State</p> 
+        </div>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Intent" target="_blank">
+        <div align="center">
+          <br>
+          <img src="https://github.com/user-attachments/assets/bcd09626-c144-4af4-b22d-937cc468c2f2" alt="Image">
+          <p>Intent</p> 
+        </div>
+      </a>
+    </td>
+  </tr>
+</table>
