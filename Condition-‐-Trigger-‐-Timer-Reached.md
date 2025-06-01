@@ -39,7 +39,7 @@ Useful to execute something after a certain set of time while still detecting.
 </table>
 
 
-## Positions
+## Restart when reached
 
 <table width="100%">
   <tr>
