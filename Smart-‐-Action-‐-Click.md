@@ -137,8 +137,8 @@ The _**Click Action**_ is executing a click gesture on your device touch screen.
     </td>
     <td width="80%" style="padding-left: 16px;">
       <p>Set/Change the offset of the click. Visible only when Visible only when the <em>Click On</em> option is set to <em>Click on condition</em></p>
-      When clicking on a detected position, Klick'r is always clicking on the center of the detected Screen Condition. The offset options allows you to
-      when Klick'r will click relatively to the Screen Condition center.
+      When clicking on a detected position, Klick'r is always clicking on the center of the detected Screen Condition. The offset options allows you 
+      to control where Klick'r will click relatively to the Screen Condition center.
     </td>
   </tr>
 </table>
