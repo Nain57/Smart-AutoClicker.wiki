@@ -2,6 +2,9 @@ The _**Change Counter Action**_ is changing the value of a _**Counter**_ in orde
 
 > [!NOTE]
 > * Unlike other Scenario items, _**Counters**_ are not directly created. Instead, they are automatically created for you when you create an _**Action**_ or a _**Condition**_ that references them.
+> * By default, all _**Counters**_ are equals to 0
+> * To verify the value of a _**Counter**_, use a <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Condition-‐-Trigger-‐-Counter-Reached" target="_blank">Counter Reached Trigger Condition</a>
+> * To display the value of a _**Counter**_, use a <a href="https://github.com/Nain57/Smart-AutoClicker/wiki/Action-‐-Notification" target="_blank">Notification Action</a>
 
 <br>
 
