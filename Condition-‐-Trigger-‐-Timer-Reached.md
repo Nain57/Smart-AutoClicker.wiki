@@ -4,6 +4,7 @@ Useful to execute something after a certain set of time while still detecting.
 > [!NOTE]
 > * If the parent _**Trigger Event**_ is enabled on start, the timer will start with the _**Scenario**_ start.
 > * Disabling/Enabling the parent _**Trigger Event**_ will restart the timer.
+> * If the parent _**Trigger Event**_ is activated again while already activated, nothing will happen (even if the timer have been reached)
 
 <br>
 
