@@ -1,7 +1,7 @@
 # Klick'r Wiki
 
 Welcome to Klick'r official documentation! Here, you will find all you need to create and optimize your automation scenario.
-Before starting, I highly recommend reading the [Smart Engine documentation](https://github.com/Nain57/Smart-AutoClicker/wiki/Smart-Scenario-‐-Engine), as it crucial to understand how Klick'r is reading your scenario.
+Before starting, I highly recommend reading the [Smart Engine documentation](https://github.com/Nain57/Smart-AutoClicker/wiki/Smart-Scenario-‐-Engine), as it crucial to understand how Klick'r is reading your scenario
 
 <br>
 
